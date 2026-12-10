@@ -1,4 +1,4 @@
-﻿# Image Steganography
+# Image Steganography
 
 ## 📌 About the Project
 
@@ -55,7 +55,7 @@ While working on this project, I got practical experience in:
 
 ## 👨‍💻 Author
 
-**Lakshmi Potturu**
+ Lakshmi Potturu
 
 ECE Graduate | C Programming | Embedded Systems | Data Structures
 
